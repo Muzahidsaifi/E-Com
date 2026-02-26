@@ -1,0 +1,163 @@
+/* ============================= */
+/* GLOBAL RESET */
+/* ============================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* ============================= */
+/* CONTAINER FIX (CENTER CONTENT) */
+/* ============================= */
+
+.home-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ============================= */
+/* IMAGE FIX */
+/* ============================= */
+
+.home-container img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease-in-out;
+}
+
+.home-container img:hover {
+  transform: scale(1.03);
+}
+
+/* ============================= */
+/* GRID RESPONSIVE FIX */
+/* ============================= */
+
+.responsive-grid {
+  display: grid;
+  gap: 10px;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .responsive-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .responsive-grid {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+/* ============================= */
+/* HORIZONTAL SCROLL FIX */
+/* ============================= */
+
+.horizontal-scroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================= */
+/* CAROUSEL FIX */
+/* ============================= */
+
+.carousel .slide img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ============================= */
+/* HEADING RESPONSIVE */
+/* ============================= */
+
+.section-title {
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #1e293b;
+}
+
+/* ============================= */
+/* FORCE DESKTOP LAYOUT EVERYWHERE */
+/* ============================= */
+
+.home-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Always 8 column grid */
+.responsive-grid,
+.horizontal-scroll {
+  display: grid !important;
+  grid-template-columns: repeat(8, 1fr) !important;
+  gap: 15px;
+  overflow: hidden !important;
+}
+
+/* Images */
+.responsive-grid img,
+.horizontal-scroll img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Section title */
+.section-title {
+  font-size: 28px;
+  letter-spacing: 4px;
+  color: #1f2937;
+  margin: 40px 0 20px;
+}
+
+/* REMOVE all mobile media queries */
+@media (max-width: 1024px) {
+  .responsive-grid,
+  .horizontal-scroll {
+    grid-template-columns: repeat(8, 1fr) !important;
+  }
+}
+
+/* Tablet */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .section-title {
+    font-size: 22px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .section-title {
+    font-size: 28px;
+  }
+}
